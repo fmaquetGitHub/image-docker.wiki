@@ -1,4 +1,18 @@
 # Commandes docker
+
+## IMAGES
+**Lister toutes les images**
+
+`docker images`
+
+**Supprimer toutes les images**
+
+`docker rmi $(docker images -q) -f`
+
+**Supprimer toutes les images sans tag**
+
+`docker rmi $(docker images | grep "^<none>" | awk '{print }')`
+
 ## CONTAINERS
 **Lister tous les containers**
 
@@ -16,18 +30,7 @@
 
 `docker rm 'docker ps -a -q'`
 
-## IMAGES
-**Lister toutes les images**
 
-`docker images`
-
-**Supprimer toutes les images**
-
-`docker rmi $(docker images -q) -f`
-
-**Supprimer toutes les images sans tag**
-
-`docker rmi $(docker images | grep "^<none>" | awk '{print }')`
 
 ## VOLUMES
 
