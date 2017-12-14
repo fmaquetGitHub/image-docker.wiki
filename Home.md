@@ -29,11 +29,11 @@
 
 **Stopper tous les containers**
 
-`docker stop 'docker ps -q'`
+`docker stop $(docker ps -a -q)`
 
 **Supprimer tous les container**
 
-`docker rm 'docker ps -a -q'`
+`docker rm $(docker ps -a -q)`
 
 
 
