@@ -13,6 +13,11 @@
 
 `docker rmi $(docker images | grep "^<none>" | awk '{print }')`
 
+**Création d'une image**
+
+`docker build -t <nom-image> <chemin-Dockerfile>`
+
+
 ## CONTAINERS
 **Lister tous les containers**
 
